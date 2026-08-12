@@ -1,0 +1,171 @@
+/* ===========================
+   ESTILO GERAL DA PÁGINA
+   =========================== */
+
+body{
+
+
+    /* Cor de fundo da página */
+    background: #f2f2f2;
+
+    /* Fonte utilizada em todo o site */
+    font-family: Arial, sans-serif;
+
+    /* Remove a margem padrão do navegador */
+    margin: 0;
+
+    /* Remove o espaçamento interno padrão */
+    padding: 0;
+
+}
+
+
+/* ===========================
+   CONTAINER PRINCIPAL
+   =========================== */
+
+.container{
+
+    /* Largura da caixa */
+    width: 500px;
+
+    /* Centraliza horizontalmente */
+    margin: 80px auto;
+
+    /* Cor de fundo da caixa */
+    background: white;
+
+    /* Espaçamento interno */
+    padding: 40px;
+
+    /* Arredonda os cantos */
+    border-radius: 15px;
+
+    /* Centraliza o texto */
+    text-align: center;
+
+    /* Adiciona uma sombra */
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.15);
+
+}
+
+.mensagem {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.mensagem.erro {
+    background-color: #f8d7da;
+    color: #842029;
+    border: 1px solid #f5c2c7;
+}
+
+.mensagem.sucesso {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+}
+
+
+/* ===========================
+   TÍTULO
+   =========================== */
+
+h1{
+
+    /* Cor do texto */
+    color: #0a7cff;
+
+    /* Tamanho da fonte */
+    font-size: 36px;
+
+}
+
+
+/* ===========================
+   PARÁGRAFO
+   =========================== */
+
+p{
+
+    /* Cor do texto */
+    color: #555;
+
+    /* Tamanho da fonte */
+    font-size: 18px;
+
+}
+
+
+/* ===========================
+   BOTÃO
+   =========================== */
+
+.botao{
+
+    display: inline-block;
+
+    /* Cor de fundo */
+    background: #0a7cff;
+
+    /* Cor do texto */
+    color: white;
+
+    /* Espaçamento interno
+       15px em cima e embaixo
+       30px nas laterais */
+    padding: 15px 30px;
+
+    /* Arredonda os cantos */
+    border-radius: 8px;
+
+    /* Remove a borda padrão */
+    border: none;
+
+    /* Tamanho da fonte */
+    font-size: 18px;
+
+    /* Muda o cursor para uma mãozinha */
+    cursor: pointer;
+
+}
+
+.botaoVoltar{
+
+    display: inline-block;
+
+    /* Cor de fundo */
+    background: #0a7cff;
+
+    /* Cor do texto */
+    color: white;
+
+    /* Espaçamento interno
+       15px em cima e embaixo
+       30px nas laterais */
+    padding: 5px 10px;
+
+    /* Arredonda os cantos */
+    border-radius: 8px;
+
+    /* Remove a borda padrão */
+    border: none;
+
+    /* Tamanho da fonte */
+    font-size: 13px;
+
+    /* Muda o cursor para uma mãozinha */
+    cursor: pointer;
+
+/* ===========================
+   EFEITO AO PASSAR O MOUSE
+   =========================== */
+
+button:hover{
+
+    /* Cor quando o mouse estiver sobre o botão */
+    background: #085ec2;
+
+}

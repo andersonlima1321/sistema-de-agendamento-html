@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>Agendamento</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<button onclick="window.location.href='{{ url_for('inicio') }}'" class="botaoVoltar">voltar</button>
+
+{% with mensagens = get_flashed_messages(with_categories=true) %}
+
+    {% if mensagens %}
+
+        {% for categoria, mensagem in mensagens %}
+
+            <div class="mensagem {{ categoria }}">
+                {{ mensagem }}
+            </div>
+
+        {% endfor %}
+
+    {% endif %}
+
+{% endwith %}
+
+<div class="container">
+    <h1>Agentamento</h1>
+
+    <form action="/agendar" method="POST">
+        <!-- Nome -->
+        <label for="nome"></label>
+
+        <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Digite seu nome">
+
+        <br><br>
+        <!-- Telefone -->
+        <label for="telefone"></label>
+
+        <input
+        text="telefone"
+        id="telefone"
+        name="telefone"
+        placeholder="(00) 00000-0000">
+        <br><br>
+
+        <!-- Serviço -->
+        <label for="servico">Serviço</label>
+        <select id="servico" name="servico">
+            <option>Corte de Cabelo</option>
+            <option>Barba</option>
+            <option>Cabelo + Barba</option>
+        </select>
+
+        <br><br>
+        <!-- Data -->
+        <label for="data"></label>
+        <input
+                type="date"
+                id="data"
+                name="data">
+        <br><br>
+
+        <!-- Horario -->
+        <label for="horario"></label>
+        <input
+            type="time"
+            id="horario"
+            name="horario">
+        <br><br>
+
+        <button type="submit" class="botao">Agendar</button>
+    </form>
+</div>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns="http://www.w3.org/1999/html">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Agendamentos</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+<button onclick="window.location.href='{{ url_for('inicio') }}'" class="botaoVoltar">voltar</button>
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+              {% for category, message in messages %}
+                <div class="mensagem {{ category }}">
+                      {{ messagem }}
+                </div>
+              {% endfor %}
+        {% endif %}
+{% endwith %}
+
+
+<div class="container">
+
+    <h1>Lista de Agendamentos</h1>
+
+    <table border="1">
+
+        <tr>
+
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Telefone</th>
+            <th>Serviço</th>
+            <th>Data</th>
+            <th>Horário</th>
+
+        </tr>
+
+        {% for agendamento in agendamentos %}
+
+        <tr>
+
+            <td>{{ agendamento[0] }}</td>
+            <td>{{ agendamento[1] }}</td>
+            <td>{{ agendamento[2] }}</td>
+            <td>{{ agendamento[3] }}</td>
+            <td>{{ agendamento[4] }}</td>
+            <td>{{ agendamento[5] }}</td>
+
+            <td>
+                <a href="{{ url_for('editar', id=agendamento[0]) }}" class="botaoVoltar">
+                    Editar
+                </a>
+
+
+                <a href="{{ url_for('excluir', id=agendamento[0]) }}" class="botaoVoltar">
+                    Excluir
+                </a>
+            </td>
+
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br><br>
+
+
+</div>
+
+</body>
+
+</html>

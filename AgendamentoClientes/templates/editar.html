@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Editar Agendamento</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Editar Agendamento</h1>
+
+        <form method="POST">
+
+            <label for="nome">Nome:</label>
+
+            <input
+                type="text"
+                id="nome"
+                name="nome"
+                value="{{ agendamento[1] }}"
+                required
+            >
+
+            <label for="telefone">Telefone:</label>
+
+            <input
+                type="text"
+                id="telefone"
+                name="telefone"
+                value="{{ agendamento[2] }}"
+                required
+            >
+
+            <label for="servico">Serviço:</label>
+
+            <input
+                type="text"
+                id="servico"
+                name="servico"
+                value="{{ agendamento[3] }}"
+                required
+            >
+
+            <label for="data">Data:</label>
+
+            <input
+                type="date"
+                id="data"
+                name="data"
+                value="{{ agendamento[4] }}"
+                required
+            >
+            <br>
+            <label for="horario">Horário:</label>
+
+            <input
+                type="time"
+                id="horario"
+                name="horario"
+                value="{{ agendamento[5] }}"
+                required
+            >
+            <br><br>
+            <button type="submit" class="botaoVoltar">Editar
+                Salvar Alterações
+            </button>
+
+        </form>
+
+        <br>
+
+        <button
+            onclick="window.location.href='/agendamentos'"
+            class="botaoVoltar">
+            Voltar
+        </button>
+
+    </div>
+
+</body>
+
+</html>
